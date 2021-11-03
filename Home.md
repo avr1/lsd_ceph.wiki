@@ -48,9 +48,9 @@ https://computingforgeeks.com/wp-content/uploads/2020/03/ceph-placement-groups.p
 
 ## FIO
 
-set ceph config ENV. otherwise rados_conf_read_file failed.
- * - $CEPH_CONF (environment variable)
+set ceph config ENV. otherwise rados_conf_read_file failed. Set using: export CEPH_CONF=~/ceph/build/ceph.conf
+Other options to set config.
  * - /etc/ceph/ceph.conf
  * - ~/.ceph/config
  * - ceph.conf (in the current working directory)
-export CEPH_CONF=~/ceph/build/ceph.conf
+
